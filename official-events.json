@@ -1,17 +1,5 @@
 [
   {
-    "id": "official-151120",
-    "title": "中航光电科技股份有限公司",
-    "company": "中航光电科技股份有限公司",
-    "kind": "线下",
-    "location": "启航楼202",
-    "datetime": "2026-12-01 13:30-15:00（周二）",
-    "date": "2026-12-01",
-    "official_url": "https://myjob.dlmu.edu.cn/teachin/view/id/151120",
-    "source": "official",
-    "source_label": "就业网"
-  },
-  {
     "id": "official-151121",
     "title": "中建三局总承包建设有限公司",
     "company": "中建三局总承包建设有限公司",
@@ -68,6 +56,18 @@
     "datetime": "2026-12-04 10:00-11:30（周五）",
     "date": "2026-12-04",
     "official_url": "https://myjob.dlmu.edu.cn/teachin/view/id/151124",
+    "source": "official",
+    "source_label": "就业网"
+  },
+  {
+    "id": "official-151120",
+    "title": "中航光电科技股份有限公司",
+    "company": "中航光电科技股份有限公司",
+    "kind": "线下",
+    "location": "启航楼202",
+    "datetime": "2026-12-01 13:30-15:00（周二）",
+    "date": "2026-12-01",
+    "official_url": "https://myjob.dlmu.edu.cn/teachin/view/id/151120",
     "source": "official",
     "source_label": "就业网"
   }
