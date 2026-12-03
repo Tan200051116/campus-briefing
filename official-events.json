@@ -1,17 +1,5 @@
 [
   {
-    "id": "official-151123",
-    "title": "美丽中国支教项目空中宣讲会",
-    "company": "美丽中国支教项目空中宣讲会",
-    "kind": "线上",
-    "location": "线上宣讲",
-    "datetime": "2026-12-03 19:00-20:00（周四）",
-    "date": "2026-12-03",
-    "official_url": "https://myjob.dlmu.edu.cn/teachin/view/id/151123",
-    "source": "official",
-    "source_label": "就业网"
-  },
-  {
     "id": "official-151124",
     "title": "许昌智能继电器股份有限公司",
     "company": "许昌智能继电器股份有限公司",
@@ -44,6 +32,18 @@
     "datetime": "2026-12-03 13:30-15:00（周四）",
     "date": "2026-12-03",
     "official_url": "https://myjob.dlmu.edu.cn/teachin/view/id/151119",
+    "source": "official",
+    "source_label": "就业网"
+  },
+  {
+    "id": "official-151123",
+    "title": "美丽中国支教项目空中宣讲会",
+    "company": "美丽中国支教项目空中宣讲会",
+    "kind": "线上",
+    "location": "线上宣讲",
+    "datetime": "2026-12-03 19:00-20:00（周四）",
+    "date": "2026-12-03",
+    "official_url": "https://myjob.dlmu.edu.cn/teachin/view/id/151123",
     "source": "official",
     "source_label": "就业网"
   }
