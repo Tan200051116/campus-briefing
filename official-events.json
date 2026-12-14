@@ -12,6 +12,18 @@
     "source_label": "就业网"
   },
   {
+    "id": "official-151131",
+    "title": "郑州高途云集教育科技有限公司",
+    "company": "郑州高途云集教育科技有限公司",
+    "kind": "线上",
+    "location": "线上宣讲",
+    "datetime": "2026-12-21 16:00-16:30（周一）",
+    "date": "2026-12-21",
+    "official_url": "https://myjob.dlmu.edu.cn/teachin/view/id/151131",
+    "source": "official",
+    "source_label": "就业网"
+  },
+  {
     "id": "official-151133",
     "title": "金华市金丰速运有限公司",
     "company": "金华市金丰速运有限公司",
@@ -20,6 +32,18 @@
     "datetime": "2026-12-23 13:30-15:00（周三）",
     "date": "2026-12-23",
     "official_url": "https://myjob.dlmu.edu.cn/teachin/view/id/151133",
+    "source": "official",
+    "source_label": "就业网"
+  },
+  {
+    "id": "official-151135",
+    "title": "星火教育27届校园招聘-空中宣讲会",
+    "company": "星火教育27届校园招聘-空中宣讲会",
+    "kind": "线上",
+    "location": "线上宣讲",
+    "datetime": "2026-12-23 18:30-20:30（周三）",
+    "date": "2026-12-23",
+    "official_url": "https://myjob.dlmu.edu.cn/teachin/view/id/151135",
     "source": "official",
     "source_label": "就业网"
   },
