@@ -12,6 +12,18 @@
     "source_label": "就业网"
   },
   {
+    "id": "official-151143",
+    "title": "深圳新东方培训学校",
+    "company": "深圳新东方培训学校",
+    "kind": "线上",
+    "location": "线上宣讲",
+    "datetime": "2026-12-22 18:30-20:30（周二）",
+    "date": "2026-12-22",
+    "official_url": "https://myjob.dlmu.edu.cn/teachin/view/id/151143",
+    "source": "official",
+    "source_label": "就业网"
+  },
+  {
     "id": "official-151139",
     "title": "【访校直播】美丽中国2027级项目老师招募宣讲会",
     "company": "【访校直播】美丽中国2027级项目老师招募宣讲会",
@@ -73,11 +85,11 @@
   },
   {
     "id": "official-151142",
-    "title": "京东TET管培专场宣讲",
-    "company": "京东TET管培专场宣讲",
+    "title": "京东2027 TET管培生专场宣讲",
+    "company": "京东2027 TET管培生专场宣讲",
     "kind": "线下",
     "location": "启航楼101",
-    "datetime": "2026-12-24 18:00-19:00（周四）",
+    "datetime": "2026-12-24 18:30-19:30（周四）",
     "date": "2026-12-24",
     "official_url": "https://myjob.dlmu.edu.cn/teachin/view/id/151142",
     "source": "official",
