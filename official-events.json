@@ -1,17 +1,5 @@
 [
   {
-    "id": "official-151142",
-    "title": "京东2027 TET管培生专场宣讲",
-    "company": "京东2027 TET管培生专场宣讲",
-    "kind": "线下",
-    "location": "启航楼101",
-    "datetime": "2026-12-24 18:30-19:30（周四）",
-    "date": "2026-12-24",
-    "official_url": "https://myjob.dlmu.edu.cn/teachin/view/id/151142",
-    "source": "official",
-    "source_label": "就业网"
-  },
-  {
     "id": "official-151141",
     "title": "四川省宜宾普什集团有限公司",
     "company": "四川省宜宾普什集团有限公司",
@@ -68,6 +56,18 @@
     "datetime": "2026-12-24 14:00-15:00（周四）",
     "date": "2026-12-24",
     "official_url": "https://myjob.dlmu.edu.cn/teachin/view/id/151134",
+    "source": "official",
+    "source_label": "就业网"
+  },
+  {
+    "id": "official-151142",
+    "title": "京东2027 TET管培生专场宣讲",
+    "company": "京东2027 TET管培生专场宣讲",
+    "kind": "线下",
+    "location": "启航楼101",
+    "datetime": "2026-12-24 18:30-19:30（周四）",
+    "date": "2026-12-24",
+    "official_url": "https://myjob.dlmu.edu.cn/teachin/view/id/151142",
     "source": "official",
     "source_label": "就业网"
   }
